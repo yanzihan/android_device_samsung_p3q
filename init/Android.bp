@@ -1,0 +1,18 @@
+//
+// Copyright (C) 2025 The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "init.p3q.rc",
+    src: "init.p3q.rc",
+    sub_dir: "init/hw",
+    soc_specific: true,
+}
+
+prebuilt_etc {
+    name: "multi.android.hardware.nfc@1.2-service.rc",
+    src: "multi.android.hardware.nfc@1.2-service.rc",
+    sub_dir: "init/",
+    soc_specific: true,
+}
